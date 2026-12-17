@@ -1,12 +1,12 @@
 {
-    "version": "0.16.1",
+    "version": "0.16.2",
     "description": "Self-hosted Firecrawl & Playwright alternative in one Rust + V8 binary (zero Chromium): HTTP API, CDP, Firecrawl v1/v2, 15-tool MCP stdio, native WebMCP, 21-engine meta-search.",
     "homepage": "https://diting.aginx.net/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yinnho/diting/releases/download/v0.16.1/diting-0.16.1-x86_64-pc-windows-msvc.zip",
-            "hash": "83d59c18ec8eb7829ab693af18eab6a340e58e61ae4597e5b738dfbf66868433",
+            "url": "https://github.com/yinnho/diting/releases/download/v0.16.2/diting-0.16.2-x86_64-pc-windows-msvc.zip",
+            "hash": "add5b50ccc609e433af449867606627dc41c05c23f009c9cc0fb0ffa55d9a6ff",
             "extract_dir": "diting-0.16.0-x86_64-pc-windows-msvc"
         }
     },
