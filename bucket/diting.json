@@ -7,7 +7,7 @@
         "64bit": {
             "url": "https://github.com/yinnho/diting/releases/download/v0.16.2/diting-0.16.2-x86_64-pc-windows-msvc.zip",
             "hash": "add5b50ccc609e433af449867606627dc41c05c23f009c9cc0fb0ffa55d9a6ff",
-            "extract_dir": "diting-0.16.0-x86_64-pc-windows-msvc"
+            "extract_dir": "diting-0.16.2-x86_64-pc-windows-msvc"
         }
     },
     "bin": "diting.exe",
