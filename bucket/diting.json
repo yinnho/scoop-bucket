@@ -1,13 +1,13 @@
 {
-    "version": "0.16.3",
+    "version": "0.16.4",
     "description": "Self-hosted Firecrawl & Playwright alternative in one Rust + V8 binary (zero Chromium): HTTP API, CDP, Firecrawl v1/v2, 15-tool MCP stdio, native WebMCP, 21-engine meta-search.",
     "homepage": "https://diting.aginx.net/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yinnho/diting/releases/download/v0.16.3/diting-0.16.3-x86_64-pc-windows-msvc.zip",
-            "hash": "f63fb84f905cd3623376a565f8b9611a796a18b72cf54c259a03c84867e8b975",
-            "extract_dir": "diting-0.16.3-x86_64-pc-windows-msvc"
+            "url": "https://github.com/yinnho/diting/releases/download/v0.16.4/diting-0.16.4-x86_64-pc-windows-msvc.zip",
+            "hash": "b70b8e48a360817d6025bc1f5c78adc110f84b2f05a5504dfe3b86235987f74b",
+            "extract_dir": "diting-0.16.4-x86_64-pc-windows-msvc"
         }
     },
     "bin": "diting.exe",
@@ -17,8 +17,8 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/yinnho/diting/releases/download/v$version/diting-$version-x86_64-pc-windows-msvc.zip",
-                "extract_dir": "diting-$version-x86_64-pc-windows-msvc",
+                "url": "https://github.com/yinnho/diting/releases/download/v0.16.4/diting-0.16.4-x86_64-pc-windows-msvc.zip",
+                "extract_dir": "diting-0.16.4-x86_64-pc-windows-msvc",
                 "hash": {
                     "url": "$url.sha256"
                 }
